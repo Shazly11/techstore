@@ -1,0 +1,85 @@
+/* ===========================
+        GALLERY
+=========================== */
+
+.gallery{
+
+    background:#f8fafc;
+
+}
+
+.gallery-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.main-image{
+
+    width:650px;
+
+    margin-bottom:30px;
+
+}
+
+.main-image img{
+
+    width:100%;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+        transition: .3s ease;
+
+
+}
+
+.thumbnail-images{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.thumbnail-images img{
+
+    width:90px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+    border:3px solid transparent;
+
+}
+
+.thumbnail-images img:hover{
+
+    transform:scale(1.08);
+
+}
+
+.thumbnail-images img.active{
+
+    border-color:var(--primary);
+
+}
+
+.thumb{
+
+    transition:.3s;
+
+}
+
+.thumb:hover{
+
+    transform:scale(1.1);
+
+}

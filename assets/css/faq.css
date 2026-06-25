@@ -1,0 +1,85 @@
+/* ===========================
+            FAQ
+=========================== */
+
+.faq{
+
+    background:#f8fafc;
+
+}
+
+.faq-container{
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+.faq-item{
+
+    background:white;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+    box-shadow:var(--shadow);
+
+    overflow:hidden;
+
+}
+
+.faq-question{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    cursor:pointer;
+
+}
+
+.faq-question h3{
+
+    font-size:20px;
+
+}
+
+.faq-question span{
+
+    font-size:30px;
+
+    color:var(--primary);
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+}
+
+.faq-answer p{
+
+    padding:0 20px 20px;
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+}
+
+.faq-item.active .faq-answer{
+
+    max-height:200px;
+
+}
